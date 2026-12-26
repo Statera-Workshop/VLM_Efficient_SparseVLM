@@ -1,0 +1,17 @@
+{
+ "name": "vlmtok_sparsevlm",
+ "group": "P4_VLMTOK",
+ "stage": "S-infer",
+ "verdict": "pass",
+ "reason": "stable, accuracy above 0.6 with fewer visual tokens",
+ "metric": "accuracy (colour presence, 200 yes / no questions)",
+ "value": 0.77,
+ "chance": 0.5,
+ "first10_loss": null,
+ "last10_loss": null,
+ "gpu_h": 0.014,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-26 17:49",
+ "notes": "SparseVLM (Zhang et al. 2024): text raters score the visual tokens; 576 -> 300 / 200 / 110 at layers 2 / 6 / 15, the best 30 % of the dropped tokens recycled into 1/10 cluster averages; visual tokens 576 -> 112 (last layer, mean); unreduced model 0.7850; present 0.990, absent 0.550; parsable replies 200/200; weights llava-hf/llava-1.5-7b-hf; peak VRAM 13.2 GiB; seed 777"
+}
